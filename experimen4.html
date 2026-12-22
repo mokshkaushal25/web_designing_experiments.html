@@ -1,17 +1,57 @@
 <!DOCTYPE html>
-<html >
+<html>
 <head>
     <title>HTML</title>
 </head>
 <body>
-    <h2>HTML FORMS</h2>
+
+<center>
+    <div style="border:2px solid black; width:500px; padding:20px;">
+
+    <h2>Hotel Room Booking Form</h2>
+
     <form>
-        <label for ="username">Username</label><br>
-        <input type="text" id=""username name="username"><br><br>
-        <label for="password">password:</label><br>
-        <input type="password" id="password" name="password"><br><br>
-        <input type="submit" value="submit">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone"><br><br>
+
+        <label for="checkin">Check-in Date:</label>
+        <input type="date" id="checkin" name="checkin"><br><br>
+
+        <label for="checkout">Check-out Date:</label>
+        <input type="date" id="checkout" name="checkout"><br><br>
+
+        <label for="roomtype">Room Type:</label>
+        <select id="roomtype" name="roomtype">
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+            <option>Suite</option>
+        </select><br><br>
+
+        <label for="guests">Number of Guests:</label>
+        <input type="number" id="guests" name="guests"><br><br>
+
+        <label for="requests">Special Requests:</label><br>
+        <textarea id="requests" name="requests" rows="4" cols="40"></textarea><br><br>
+
+        <input type="submit" value="Book Now">
+        <input type="reset" value="Reset Form">
     </form>
-    
+
+    </div>
+</center>
+<br><hr>
+    <p>
+        <b>Name:</b> Moksh Kaushal<br>
+        <b>Admission number:</b> 2026B15310006<br>
+        <b>Branch/Section:</b> CSE AIML /4
+    </p>
+
 </body>
 </html>
