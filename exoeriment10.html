@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ShopEase - E-Commerce Navbar</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar Container using Flexbox */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a1a1a;
+    color: white;
+    padding: 15px 30px;
+}
+
+/* Logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Center Menu Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #ff9900;
+}
+
+/* Right Side Buttons (Cart & Login) */
+.nav-actions {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-actions a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Main Content Area */
+.content {
+    padding: 30px;
+}
+
+.content h1 {
+    margin-bottom: 10px;
+}
+
+/* Footer / Student Details */
+.student-details {
+    margin-top: 250px;
+    padding: 20px 30px;
+    border-top: 1px solid #ccc;
+    line-height: 1.6;
+}
+
+/* Media Query for Mobile Responsiveness */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+    <div class="logo">ShopEase</div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Deals</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+        <a href="#">Cart</a>
+        <a href="#">Login</a>
+    </div>
+</nav>
+
+<!-- Main Welcome Section -->
+<div class="content">
+    <h1>Welcome to ShopEase!</h1>
+    <p>Your one-stop destination for all shopping needs.</p>
+</div>
+
+<!-- Student Details -->
+<div class="student-details">
+    <p><strong>Name:</strong> Moksh Kaushal</p>
+    <p><strong>Admission number:</strong> 2026B15310006</p>
+    <p><strong>Branch/Section:</strong> CSE AIML / 4</p>
+</div>
+
+</body>
+</html>
